@@ -41,23 +41,31 @@ export default class CronExtension extends CoreKernelExtension {
 
   private async startCron({ name, cron, eventName }: CronRegistration) {
     this.log('register', `${name} @`, cron);
+    // A second timer with the same name takes the place of the first one
+    this.list.get(name)?.stop();
     this.list.set(
       name,
       nodeCron.schedule(cron, async () => {
         this.log('trigger', name);
-        await this.getKernel().triggerEvent(eventName);
+        try {
+          await this.getKernel().triggerEvent(eventName);
+        } catch (e) {
+          this.error(`${name} failed`, e);
+        }
       }),
     );
   }
 
   async stopCron(name: string) {
+    const waiting = this.cronList.length;
+    this.cronList = this.cronList.filter((el) => el.name !== name);
     const task = this.list.get(name);
     if (task) {
       task.stop();
       this.list.delete(name);
       return true;
     }
-    return false;
+    return this.cronList.length < waiting;
   }
 
   async registerCron(...cron: CronRegistration[]) {

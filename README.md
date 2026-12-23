@@ -95,6 +95,14 @@ class CleanupService extends CronService {
 this.addService(new CleanupService(this));
 ```
 
+If an action can take longer than the time until the next one, decide what happens then:
+
+```typescript
+super(module, '* * * * *', 'cleanup', { overlap: 'skip' });
+```
+
+`allow` starts it anyway (default), `skip` leaves it out, `queue` runs it afterwards.
+
 ## Documentation
 - [Documentation](https://grandlinex.github.io/bundle-cron/)
 - [GrandLineX Docs](https://grandlinex.github.io/docs/)
