@@ -28,3 +28,5 @@ junit.xml
 tsconfig-cjs.json
 tsdown.config.ts
 vitest.config.ts
+CHANGELOG.md
+MIGRATION.md
