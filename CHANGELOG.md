@@ -1,7 +1,9 @@
 # Changelog
 All notable changes to this project will be documented in this file.
 
-## [Unreleased]
+## [4.0.0-alpha.1] - Unreleased
+### Changed
+- Breaking: needs exactly `@grandlinex/core` 4.0.0-alpha.1
 ### Fixed
 - README: the example uses `CronModule.extension` and `eventName` instead of the
   removed `CronClient`. Added an example for `CronService`.
