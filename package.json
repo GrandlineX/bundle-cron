@@ -1,7 +1,7 @@
 {
   "name": "@grandlinex/bundle-cron",
   "version": "4.0.0-alpha.1",
-  "description": "",
+  "description": "Scheduled jobs for GrandLineX",
   "type": "module",
   "exports": {
     ".": {
@@ -67,6 +67,13 @@
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/GrandlineX/bundle-cron"
+    "url": "git+https://github.com/GrandlineX/bundle-cron.git"
+  },
+  "homepage": "https://www.grandlinex.com/docs/packages/bundle-cron/",
+  "bugs": {
+    "url": "https://github.com/GrandlineX/bundle-cron/issues"
+  },
+  "publishConfig": {
+    "access": "public"
   }
 }
