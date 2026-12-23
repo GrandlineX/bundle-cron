@@ -13,6 +13,7 @@ Contains breaking changes, see [MIGRATION.md](MIGRATION.md).
 - A second timer with the same name replaces the first one, before both went on
 - An error in the function of an event is written to the log of the extension
 - The README describes installation, use and settings, and links to the new documentation
+- The npm package no longer contains the settings of the build
 ### Fixed
 - `stopCron` also removes a timer that was registered before the start
 - A `CronService` without `CronModule` logs an error instead of ending the process
