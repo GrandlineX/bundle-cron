@@ -28,49 +28,72 @@ GrandLineX is an out-of-the-box server framework.
 
 
 
-## Install 
+## Install
+
+```sh
+npm install @grandlinex/bundle-cron
+```
 
 ### Example
 
 ```typescript
+import { CoreKernel } from '@grandlinex/core';
+import { CronModule } from '@grandlinex/bundle-cron';
 
 class TestKernel extends CoreKernel<any> {
-  constructor(appName:string, appCode:string) {
-    super( { appName, appCode});
-    
+  constructor(appName: string, appCode: string) {
+    super({ appName, appCode });
+
     // ...
 
-      /** 
-       * Add the module to the kernel
-       */
-      
-      this.addModule(new CronModule(this));
+    /**
+     * Add the module to the kernel
+     */
+    const cron = new CronModule(this);
+    this.addModule(cron);
 
-      /**
-       * Define kernel event
-       */
-      
-      this.on("test-trigger",()=>{
-          console.log("test-trigger");
-      })
-      
-      /**
-       * Add cron timer
-       */
-      const mod = kernel.getChildModule('cron') as CronModule;
-     
-      const client = mod.getClient() as CronClient;
-       client.registerCron({
-          trigger: 'test-trigger',
-          name: 'test',
-          cron: '0 * * * *',
-      });
+    /**
+     * Define kernel event
+     */
+    this.on('test-trigger', async () => {
+      console.log('test-trigger');
+    });
+
+    /**
+     * Add cron timer
+     */
+    cron.extension.registerCron({
+      name: 'test',
+      cron: '0 * * * *',
+      eventName: 'test-trigger',
+    });
+  }
+}
+```
+
+Outside of the kernel class, get the extension with
+`kernel.getExtension<CronExtension>('cron')`.
+
+### Cron service
+
+A `CronService` registers its own timer and runs `cronAction()`:
+
+```typescript
+import { CronService } from '@grandlinex/bundle-cron';
+
+class CleanupService extends CronService {
+  constructor(module: CleanupModule) {
+    super(module, '0 * * * *', 'cleanup');
+  }
+
+  async cronAction() {
+    this.log('Cleaning up');
   }
 }
 
+// In the constructor of the module:
+this.addService(new CleanupService(this));
 ```
-
- 
 
 ## Documentation
 - [Documentation](https://grandlinex.github.io/bundle-cron/)
