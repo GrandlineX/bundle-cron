@@ -1,0 +1,428 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<testsuites name="vitest tests" tests="82" failures="0" errors="0" time="11.941945303">
+    <testsuite name="tests/core.test.ts" timestamp="2026-12-24T01:32:54.097Z" hostname="runnervmee2he" tests="77" failures="0" errors="0" skipped="0" time="5.066156557">
+        <testcase classname="tests/core.test.ts" name="start &gt; Clean start &gt; preload" time="0.001938794">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="start &gt; Clean start &gt; start kernel" time="1.010193762">
+            <system-out>
+[32m[I][2026-12-24 01:32:47](kernel) Starting Kernel[0m
+[32m[I][2026-12-24 01:32:47](kernel) ⊢ Code:           tkernel[0m
+[32m[I][2026-12-24 01:32:47](kernel) ⊢ Version:        4.0.0[0m
+[32m[I][2026-12-24 01:32:47](kernel) ⊢ Mode:           Prod[0m
+[32m[I][2026-12-24 01:32:47](kernel) ⊢ Mod count:      3[0m
+[32m[I][2026-12-24 01:32:47](kernel) ⊢ Action count:   1[0m
+[32m[I][2026-12-24 01:32:47](kernel) ⊢ Service count:  2[0m
+[32m[I][2026-12-24 01:32:47](kernel) ⊢ Log level:      0[0m
+[35m[D][2026-12-24 01:32:47](kernel) Run startup script[0m
+[35m[D][2026-12-24 01:32:47](kernel) Global folder for GLOBAL_FOLDER_DEV @/home/runner/work/bundle-cron/bundle-cron/data/config/TestKernel/dev created[0m
+[35m[D][2026-12-24 01:32:47](kernel) Global folder for GLOBAL_FOLDER_RES @/home/runner/work/bundle-cron/bundle-cron/res created[0m
+[35m[D][2026-12-24 01:32:47](kernel) Global folder for GLOBAL_FOLDER_RES_IMAGE @/home/runner/work/bundle-cron/bundle-cron/res/image created[0m
+[34m[V][2026-12-24 01:32:47](kernel) pre[0m
+
+[32m[I][2026-12-24 01:32:47](kernel) Startup script complete[0m
+[35m[D][2026-12-24 01:32:47](kernel) Run launcher[0m
+
+[34m[V][2026-12-24 01:32:47](kernel) core-load[0m
+
+[35m[D][2026-12-24 01:32:47](dbcore) no structure[0m
+
+[35m[D][2026-12-24 01:32:47](cache-inMemCache-core) Init cache:cache-inMemCache-core[0m
+
+[34m[V][2026-12-24 01:32:47](coreModule) run-before-service[0m
+
+[35m[D][2026-12-24 01:32:47](background-service) Starting[0m
+
+[34m[V][2026-12-24 01:32:47](kernel) load[0m
+
+[34m[V][2026-12-24 01:32:47](testBaseModuleModule) run-before-service[0m
+
+[35m[D][2026-12-24 01:32:47](BR:bridgeModule =&gt; testModule) connected[0m
+
+[35m[D][2026-12-24 01:32:47](testModuleModule) FirstTHIS[0m
+[35m[D][2026-12-24 01:32:47](testModuleModule) triggerBundleInit[0m
+
+[34m[V][2026-12-24 01:32:47](kernel) load[0m
+
+[35m[D][2026-12-24 01:32:47](testModuleModule) triggerBundleInit[0m
+[34m[V][2026-12-24 01:32:47](cronModule) run-before-service[0m
+
+[35m[D][2026-12-24 01:32:47](dbtestModule) no structure[0m
+
+[34m[V][2026-12-24 01:32:47](dbtestModule) no dependents,test_entity[0m
+
+[35m[D][2026-12-24 01:32:47](cache-inMemCache-testModule) Init cache:cache-inMemCache-testModule[0m
+
+[35m[D][2026-12-24 01:32:47](test-action) register[0m
+[34m[V][2026-12-24 01:32:47](testModuleModule) run-before-service[0m
+
+[35m[D][2026-12-24 01:32:47](background-service) Starting[0m
+
+[34m[V][2026-12-24 01:32:47](background-service) RUNNING[0m
+[34m[V][2026-12-24 01:32:47](background-service) run[0m
+
+[34m[V][2026-12-24 01:32:47](background-service) RUNNING[0m
+[34m[V][2026-12-24 01:32:47](background-service) run[0m
+
+[35m[D][2026-12-24 01:32:48](bridgeModuleModule) LaterTHIS[0m
+
+[34m[V][2026-12-24 01:32:48](bridgeModuleModule) run-before-service[0m
+
+[34m[V][2026-12-24 01:32:48](cronModule) run-startup[0m
+[34m[V][2026-12-24 01:32:48](testModuleModule) run-startup[0m
+[34m[V][2026-12-24 01:32:48](bridgeModuleModule) run-startup[0m
+
+[34m[V][2026-12-24 01:32:48](coreModule) run-startup[0m
+
+[34m[V][2026-12-24 01:32:48](testBaseModuleModule) run-startup[0m
+
+[32m[I][2026-12-24 01:32:48](ex-test) Starting[0m
+
+[34m[V][2026-12-24 01:32:48](coreModule) run-final[0m
+
+[34m[V][2026-12-24 01:32:48](testBaseModuleModule) run-final[0m
+
+[34m[V][2026-12-24 01:32:48](cronModule) run-final[0m
+
+[34m[V][2026-12-24 01:32:48](testModuleModule) run-final[0m
+
+[34m[V][2026-12-24 01:32:48](bridgeModuleModule) run-final[0m
+
+[34m[V][2026-12-24 01:32:48](kernel) start[0m
+
+            </system-out>
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="start &gt; Clean start &gt; kernel info" time="0.000436851">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="start &gt; Clean start &gt; kernel folder" time="0.000302667">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; kernel extend &gt; getChild empty" time="0.001120742">
+            <system-out>
+[31m[E][2026-12-24 01:32:48](kernel) G-ERR:,Module invaldimodname not found[0m
+
+            </system-out>
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; kernel extend &gt; getOffline" time="0.000178481">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; kernel extend &gt; getAppCode" time="0.000793392">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; kernel extend &gt; getActionList" time="0.000207931">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; kernel extend &gt; getServiceList" time="0.000190325">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; Default logger:(kernel): &gt; log" time="0.000287906">
+            <system-out>
+[L][2026-12-24 01:32:48](kernel) log
+
+            </system-out>
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; Default logger:(kernel): &gt; debug" time="0.000237582">
+            <system-out>
+[35m[D][2026-12-24 01:32:48](kernel) debug[0m
+
+            </system-out>
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; Default logger:(kernel): &gt; warn" time="0.000293973">
+            <system-out>
+[43m[30m[W][2026-12-24 01:32:48](kernel) warn[0m
+
+            </system-out>
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; Default logger:(kernel): &gt; error" time="0.000170994">
+            <system-out>
+[31m[E][2026-12-24 01:32:48](kernel) error[0m
+
+            </system-out>
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; Default logger:(kernel): &gt; verbose" time="0.000144712">
+            <system-out>
+[34m[V][2026-12-24 01:32:48](kernel) verbose[0m
+
+            </system-out>
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; Default logger:(kernel): &gt; lError" time="0.000229818">
+            <system-out>
+[31m[E][2026-12-24 01:32:48](kernel) G-ERR:,TestError[0m
+
+            </system-out>
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; Default logger:(kernel): &gt; log - object" time="0.000264536">
+            <system-out>
+[L][2026-12-24 01:32:48](kernel) [object Object],[object Object]
+
+            </system-out>
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; Default logger:(kernel): &gt; log - object" time="0.00027426">
+            <system-out>
+[L][2026-12-24 01:32:48](kernel) [{&quot;test&quot;:&quot;test&quot;},{&quot;test&quot;:&quot;test&quot;}]
+
+            </system-out>
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; Default logger:(module): &gt; log" time="0.000166288">
+            <system-out>
+[L][2026-12-24 01:32:48](testBaseModuleModule) [&quot;log&quot;]
+
+            </system-out>
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; Default logger:(module): &gt; debug" time="0.000126078">
+            <system-out>
+[35m[D][2026-12-24 01:32:48](testBaseModuleModule) [&quot;debug&quot;][0m
+
+            </system-out>
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; Default logger:(module): &gt; warn" time="0.000174238">
+            <system-out>
+[43m[30m[W][2026-12-24 01:32:48](testBaseModuleModule) [&quot;warn&quot;][0m
+
+            </system-out>
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; Default logger:(module): &gt; error" time="0.000191582">
+            <system-out>
+[31m[E][2026-12-24 01:32:48](testBaseModuleModule) [&quot;error&quot;][0m
+
+            </system-out>
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; Default logger:(module): &gt; verbose" time="0.000131601">
+            <system-out>
+[34m[V][2026-12-24 01:32:48](testBaseModuleModule) [&quot;verbose&quot;][0m
+
+            </system-out>
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; Default logger:(module): &gt; lError" time="0.000199398">
+            <system-out>
+[31m[E][2026-12-24 01:32:48](testBaseModuleModule) [&quot;G-ERR:&quot;,&quot;TestError&quot;][0m
+
+            </system-out>
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; Default logger:(module): &gt; log - object" time="0.000126802">
+            <system-out>
+[L][2026-12-24 01:32:48](testBaseModuleModule) [object Object],[object Object]
+
+            </system-out>
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; Default logger:(module): &gt; log - object" time="0.000100323">
+            <system-out>
+[L][2026-12-24 01:32:48](testBaseModuleModule) [{&quot;test&quot;:&quot;test&quot;},{&quot;test&quot;:&quot;test&quot;}]
+
+            </system-out>
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; DevMode &gt; switch" time="0.000283024">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; Module: (testModule): &gt; exist" time="0.000161739">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; Module: (testModule): &gt; hasPresenter" time="0.000230688">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; Module: (testModule): &gt; hasDb" time="0.000191076">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; Module: (testModule): &gt; hasCache" time="0.000200743">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; Module: (testModule): &gt; hasClient" time="0.000228075">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; Module: (testModule): &gt; hasServiceList" time="0.001005193">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; Module: (testModule): &gt; test_trigger" time="0.000525371">
+            <system-out>
+[L][2026-12-24 01:32:48](test_trigger) [&quot;TestTriggerService triggered with payload:&quot;,null]
+
+            </system-out>
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; Module: (testModule): &gt; hasBridges" time="0.00029158">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; Module: (testModule): &gt; Bridge: (null):" time="0.000476936">
+            <system-out>
+[31m[E][2026-12-24 01:32:48](testModuleModule) [&quot;G-ERR:&quot;,&quot;no bridge module found: modnotexist&quot;][0m
+
+            </system-out>
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; Module: (bridgeModule): &gt; exist" time="0.000125803">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; Module: (bridgeModule): &gt; hasPresenter" time="0.0008622">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; Module: (bridgeModule): &gt; hasDb" time="0.000267661">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; Module: (bridgeModule): &gt; hasCache" time="0.000200904">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; Module: (bridgeModule): &gt; hasClient" time="0.000158934">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; Module: (bridgeModule): &gt; hasServiceList" time="0.000176015">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; Module: (bridgeModule): &gt; test_trigger" time="0.000235035">
+            <system-out>
+[L][2026-12-24 01:32:48](test_trigger) [&quot;TestTriggerService triggered with payload:&quot;,null]
+
+            </system-out>
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; Module: (bridgeModule): &gt; hasBridges" time="0.000390096">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; Module: (bridgeModule): &gt; Bridge: (testModule):" time="0.00020216">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; Cache &gt; set" time="0.000467276">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; Cache &gt; exist" time="0.000235108">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; Cache &gt; get" time="0.000256757">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; Cache &gt; del" time="0.000148874">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; Crypto &gt; encrypt/decrypt" time="0.001246526">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; Crypto &gt; seeded hash" time="0.000659442">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; Crypto &gt; token gen" time="0.003488564">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; Crypto &gt; keystore" time="0.00138962">
+            <system-out>
+[34m[V][2026-12-24 01:32:48](dbcore) [&quot;no dependents&quot;,&quot;g_key&quot;][0m
+
+            </system-out>
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; Service &gt; test tates" time="0.000330034">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; Service &gt; loop service cycle" time="2.005643698">
+            <system-out>
+[34m[V][2026-12-24 01:32:48](hello) [&quot;RUNNING&quot;][0m
+
+[35m[D][2026-12-24 01:32:48](hello) [&quot;try to stop service&quot;][0m
+
+[35m[D][2026-12-24 01:32:50](hello) [&quot;Service Exit&quot;][0m
+
+            </system-out>
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; CoreLogger &gt; getLogLevelFromString - all valid levels" time="0.000385392">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; CoreLogger &gt; getLogLevelFromString - unknown level throws" time="0.000210589">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; CoreLogger &gt; constructor with logLevel string" time="0.000092273">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; CoreLogger &gt; setLogLevel with string" time="0.000066546">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; CoreLogger &gt; setLogLevel with numeric LogLevel" time="0.000056804">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; CoreLogger &gt; isOnLevel" time="0.000132134">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; CoreLogger &gt; setNoColor disables ANSI codes in output" time="0.000414326">
+            <system-out>
+[E][2026-12-24 01:32:50](ch) msg
+[W][2026-12-24 01:32:50](ch) msg
+
+            </system-out>
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; CoreLogger &gt; setPrintTimestamp false omits timestamp" time="0.000311119">
+            <system-out>
+[L](ch) msg
+
+            </system-out>
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; CoreLogger &gt; printObject=true with primitive arg hits non-object branch" time="0.000326685">
+            <system-out>
+[L][2026-12-24 01:32:50](ch) [&quot;primitive string arg&quot;,42]
+
+            </system-out>
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; CoreLogChannel &gt; constructor with CoreLogger instance sets logger directly" time="0.000167185">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; CoreLogChannel &gt; constructor with null sets logger to null" time="0.000174403">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; CoreCryptoClient &gt; fromPW derives a 32-char key" time="0.000257003">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; CoreCryptoClient &gt; constructor with invalid key length throws" time="0.000269221">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; CoreCryptoClient &gt; isValid returns true for valid 32-char key" time="0.000110942">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; CoreCryptoClient &gt; getUUID generates a valid UUID string" time="0.000285016">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; CoreCryptoClient &gt; timeSavePWValidation - equal strings returns true" time="0.00013892">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; CoreCryptoClient &gt; timeSavePWValidation - same length but different returns false" time="0.000074666">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; CoreCryptoClient &gt; timeSavePWValidation - different lengths returns false" time="0.000064925">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; CoreCryptoClient &gt; keyStoreLoad with non-existent id returns null" time="0.000115199">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; CoreCryptoClient &gt; clientFromPW returns a client" time="0.00028193">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="Cron &gt; translator" time="0.017459816">
+            <system-out>
+[L][2026-12-24 01:32:50](ex-cron) [&quot;register&quot;,&quot;test @&quot;,&quot;* 1 * * * *&quot;]
+
+            </system-out>
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="end &gt; ShutDown &gt; exit kernel" time="2.001875688">
+            <system-out>
+[34m[V][2026-12-24 01:32:50](kernel) [&quot;stop&quot;][0m
+
+[32m[I][2026-12-24 01:32:50](ex-test) [&quot;Stop&quot;][0m
+
+[35m[D][2026-12-24 01:32:50](background-service) [&quot;try to stop service&quot;][0m
+
+[35m[D][2026-12-24 01:32:50](background-service) [&quot;Service Exit&quot;][0m
+
+[35m[D][2026-12-24 01:32:50](cache-inMemCache-testModule) [&quot;Clear cache:cache-inMemCache-testModule&quot;][0m
+
+[35m[D][2026-12-24 01:32:51](hello) [&quot;try to stop service&quot;][0m
+
+[35m[D][2026-12-24 01:32:51](hello) [&quot;Service Exit&quot;][0m
+
+[35m[D][2026-12-24 01:32:51](background-service) [&quot;try to stop service&quot;][0m
+
+[35m[D][2026-12-24 01:32:51](background-service) [&quot;Service Exit&quot;][0m
+
+[35m[D][2026-12-24 01:32:51](cache-inMemCache-core) [&quot;Clear cache:cache-inMemCache-core&quot;][0m
+
+            </system-out>
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="end &gt; ShutDown &gt; cleanup" time="0.000535739">
+        </testcase>
+    </testsuite>
+    <testsuite name="tests/service.test.ts" timestamp="2026-12-24T01:32:54.110Z" hostname="runnervmee2he" tests="5" failures="0" errors="0" skipped="0" time="6.875788746">
+        <testcase classname="tests/service.test.ts" name="CronService &gt; goes on after an error" time="1.845447905">
+            <system-out>
+[L][2026-12-24 01:32:47](ex-cron) register,job @,* * * * * *
+
+[L][2026-12-24 01:32:48](ex-cron) trigger,job
+
+[31m[E][2026-12-24 01:32:48](ex-cron) job failed,Error: broken[0m
+
+[L][2026-12-24 01:32:49](ex-cron) trigger,job
+
+[31m[E][2026-12-24 01:32:49](ex-cron) job failed,Error: broken[0m
+
+            </system-out>
+        </testcase>
+        <testcase classname="tests/service.test.ts" name="CronService &gt; stop ends the timer, a start begins again" time="3.092314751">
+            <system-out>
+[L][2026-12-24 01:32:49](ex-cron) register,job @,* * * * * *
+
+[L][2026-12-24 01:32:50](ex-cron) trigger,job
+
+[L][2026-12-24 01:32:51](ex-cron) register,job @,* * * * * *
+
+[L][2026-12-24 01:32:52](ex-cron) trigger,job
+
+            </system-out>
+        </testcase>
+        <testcase classname="tests/service.test.ts" name="CronService &gt; skip and queue never run two actions at once" time="0.024575269">
+            <system-out>
+[L][2026-12-24 01:32:52](ex-cron) register,job @,* * * * * *
+
+[L][2026-12-24 01:32:52](ex-cron) register,job @,* * * * * *
+
+            </system-out>
+        </testcase>
+        <testcase classname="tests/service.test.ts" name="CronService &gt; a timer can be removed before the start" time="1.102649748">
+        </testcase>
+        <testcase classname="tests/service.test.ts" name="CronService &gt; a second timer with the same name replaces the first one" time="0.808438631">
+            <system-out>
+[L][2026-12-24 01:32:53](ex-cron) register,job @,* * * * * *
+
+[L][2026-12-24 01:32:53](ex-cron) register,same @,* * * * * *
+
+[L][2026-12-24 01:32:53](ex-cron) register,same @,* * * * * *
+
+[L][2026-12-24 01:32:54](ex-cron) trigger,job
+
+[L][2026-12-24 01:32:54](ex-cron) trigger,same
+
+            </system-out>
+        </testcase>
+    </testsuite>
+</testsuites>

@@ -1,0 +1,190 @@
+<?xml version="1.0" ?>
+<!DOCTYPE coverage SYSTEM "http://cobertura.sourceforge.net/xml/coverage-04.dtd">
+<coverage lines-valid="55" lines-covered="52" line-rate="0.9454" branches-valid="16" branches-covered="14" branch-rate="0.875" timestamp="1798075974116" complexity="0" version="0.1">
+  <sources>
+    <source>/home/runner/work/bundle-cron/bundle-cron</source>
+  </sources>
+  <packages>
+    <package name="src" line-rate="1" branch-rate="1">
+      <classes>
+        <class name="CronModule.ts" filename="src/CronModule.ts" line-rate="1" branch-rate="1">
+          <methods>
+            <method name="constructor" hits="7" signature="()V">
+              <lines>
+                <line number="13" hits="7"/>
+              </lines>
+            </method>
+            <method name="initModule" hits="1" signature="()V">
+              <lines>
+                <line number="19" hits="1"/>
+              </lines>
+            </method>
+          </methods>
+          <lines>
+            <line number="14" hits="7" branch="false"/>
+            <line number="15" hits="7" branch="false"/>
+            <line number="16" hits="7" branch="false"/>
+            <line number="20" hits="1" branch="false"/>
+          </lines>
+        </class>
+        <class name="index.ts" filename="src/index.ts" line-rate="1" branch-rate="1">
+          <methods>
+          </methods>
+          <lines>
+          </lines>
+        </class>
+      </classes>
+    </package>
+    <package name="src.client" line-rate="1" branch-rate="1">
+      <classes>
+        <class name="CronExtension.ts" filename="src/client/CronExtension.ts" line-rate="1" branch-rate="1">
+          <methods>
+            <method name="constructor" hits="7" signature="()V">
+              <lines>
+                <line number="21" hits="7"/>
+              </lines>
+            </method>
+            <method name="start" hits="7" signature="()V">
+              <lines>
+                <line number="31" hits="7"/>
+              </lines>
+            </method>
+            <method name="(anonymous_2)" hits="0" signature="()V">
+              <lines>
+                <line number="33" hits="0"/>
+              </lines>
+            </method>
+            <method name="stop" hits="7" signature="()V">
+              <lines>
+                <line number="36" hits="7"/>
+              </lines>
+            </method>
+            <method name="(anonymous_4)" hits="2" signature="()V">
+              <lines>
+                <line number="37" hits="2"/>
+              </lines>
+            </method>
+            <method name="startCron" hits="9" signature="()V">
+              <lines>
+                <line number="42" hits="9"/>
+              </lines>
+            </method>
+            <method name="(anonymous_6)" hits="6" signature="()V">
+              <lines>
+                <line number="48" hits="6"/>
+              </lines>
+            </method>
+            <method name="stopCron" hits="8" signature="()V">
+              <lines>
+                <line number="59" hits="8"/>
+              </lines>
+            </method>
+            <method name="(anonymous_8)" hits="1" signature="()V">
+              <lines>
+                <line number="61" hits="1"/>
+              </lines>
+            </method>
+            <method name="registerCron" hits="10" signature="()V">
+              <lines>
+                <line number="71" hits="10"/>
+              </lines>
+            </method>
+          </methods>
+          <lines>
+            <line number="25" hits="7" branch="false"/>
+            <line number="26" hits="7" branch="false"/>
+            <line number="27" hits="7" branch="true" condition-coverage="100% (2/2)"/>
+            <line number="28" hits="7" branch="false"/>
+            <line number="32" hits="7" branch="false"/>
+            <line number="33" hits="7" branch="false"/>
+            <line number="37" hits="7" branch="false"/>
+            <line number="38" hits="2" branch="false"/>
+            <line number="43" hits="9" branch="false"/>
+            <line number="45" hits="9" branch="false"/>
+            <line number="46" hits="9" branch="false"/>
+            <line number="49" hits="6" branch="false"/>
+            <line number="50" hits="6" branch="false"/>
+            <line number="51" hits="6" branch="false"/>
+            <line number="53" hits="2" branch="false"/>
+            <line number="60" hits="8" branch="false"/>
+            <line number="61" hits="8" branch="false"/>
+            <line number="62" hits="8" branch="false"/>
+            <line number="63" hits="8" branch="true" condition-coverage="100% (2/2)"/>
+            <line number="64" hits="6" branch="false"/>
+            <line number="65" hits="6" branch="false"/>
+            <line number="66" hits="6" branch="false"/>
+            <line number="68" hits="2" branch="false"/>
+            <line number="72" hits="10" branch="true" condition-coverage="100% (2/2)"/>
+            <line number="73" hits="9" branch="false"/>
+            <line number="74" hits="9" branch="false"/>
+            <line number="77" hits="1" branch="false"/>
+          </lines>
+        </class>
+      </classes>
+    </package>
+    <package name="src.service" line-rate="0.875" branch-rate="0.8">
+      <classes>
+        <class name="CronService.ts" filename="src/service/CronService.ts" line-rate="0.875" branch-rate="0.8">
+          <methods>
+            <method name="constructor" hits="5" signature="()V">
+              <lines>
+                <line number="33" hits="5"/>
+              </lines>
+            </method>
+            <method name="(anonymous_1)" hits="13" signature="()V">
+              <lines>
+                <line number="44" hits="13"/>
+              </lines>
+            </method>
+            <method name="(anonymous_2)" hits="10" signature="()V">
+              <lines>
+                <line number="49" hits="10"/>
+              </lines>
+            </method>
+            <method name="start" hits="6" signature="()V">
+              <lines>
+                <line number="58" hits="6"/>
+              </lines>
+            </method>
+            <method name="getExtension" hits="11" signature="()V">
+              <lines>
+                <line number="74" hits="11"/>
+              </lines>
+            </method>
+            <method name="stop" hits="5" signature="()V">
+              <lines>
+                <line number="83" hits="5"/>
+              </lines>
+            </method>
+          </methods>
+          <lines>
+            <line number="39" hits="5" branch="false"/>
+            <line number="40" hits="5" branch="false"/>
+            <line number="41" hits="5" branch="false"/>
+            <line number="42" hits="5" branch="false"/>
+            <line number="43" hits="5" branch="false"/>
+            <line number="44" hits="5" branch="false"/>
+            <line number="45" hits="13" branch="true" condition-coverage="100% (2/2)"/>
+            <line number="46" hits="1" branch="false"/>
+            <line number="47" hits="1" branch="false"/>
+            <line number="49" hits="12" branch="false"/>
+            <line number="50" hits="10" branch="true" condition-coverage="100% (2/2)"/>
+            <line number="51" hits="2" branch="false"/>
+            <line number="59" hits="6" branch="false"/>
+            <line number="60" hits="6" branch="false"/>
+            <line number="61" hits="6" branch="true" condition-coverage="50% (1/2)"/>
+            <line number="62" hits="6" branch="false"/>
+            <line number="68" hits="0" branch="false"/>
+            <line number="75" hits="11" branch="false"/>
+            <line number="76" hits="11" branch="false"/>
+            <line number="78" hits="0" branch="false"/>
+            <line number="84" hits="5" branch="false"/>
+            <line number="85" hits="5" branch="false"/>
+            <line number="86" hits="5" branch="true" condition-coverage="50% (1/2)"/>
+            <line number="87" hits="0" branch="false"/>
+          </lines>
+        </class>
+      </classes>
+    </package>
+  </packages>
+</coverage>
